@@ -3,7 +3,7 @@
 > 仓库位置：`G:\Github\manufacturing-tech-article\`（Git 版本管理，长期维护）
 > 安装位置：`C:\Users\Administrator\.workbuddy\skills\manufacturing-tech-article\`（目录联接 junction，指向本仓库）
 > 用户级技能，跨项目可用，定位制造业行业通用，**不含任何具体公司信息**。
-> 本文件留在仓库根目录，不放进技能目录，避免被打包进技能。
+> 仓库根目录即技能目录（两者是同一份文件），故 ROADMAP.md 与 .git 会出现在技能目录里。**分发技能时只复制 SKILL.md、references/、samples/ 三项**，不要连带 ROADMAP.md、.git、.gitignore、.gitattributes。
 
 ## 〇、仓库与安装位置的关系
 
@@ -20,7 +20,7 @@ mklink /J "C:\Users\Administrator\.workbuddy\skills\manufacturing-tech-article" 
 
 ## 一、现状（v1.3）
 
-九个文件：
+十个文件（技能本体），另有 ROADMAP.md 与 git 元数据不属于技能内容：
 
 - `SKILL.md` — 三模式（审核／撰写／优化）、七维度评分、逐条清单硬约束、四条内容原则、输出规范
 - `references/article-structures.md` — 五类文体骨架（选型指南／项目纪实／客户案例／技术科普／企业新闻）
