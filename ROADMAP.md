@@ -20,8 +20,9 @@ mklink /J "C:\Users\Administrator\.workbuddy\skills\manufacturing-tech-article" 
 
 ## 一、现状（v1.3）
 
-十个文件（技能本体），另有 ROADMAP.md 与 git 元数据不属于技能内容：
+十个文件（技能本体），另有 README.md、ROADMAP.md 与 git 元数据不属于技能内容：
 
+- `README.md` — **v1.3.1 新增** 面向使用者的说明：技能是什么、怎么装怎么调、能带来什么、不适用边界
 - `SKILL.md` — 三模式（审核／撰写／优化）、七维度评分、逐条清单硬约束、四条内容原则、输出规范
 - `references/article-structures.md` — 五类文体骨架（选型指南／项目纪实／客户案例／技术科普／企业新闻）
 - `references/writing-playbook.md` — **v1.1 新增** 素材方法论：12 项采集表、数据翻译四式、缺口诊断表、素材不足三条退路
@@ -102,4 +103,5 @@ mklink /J "C:\Users\Administrator\.workbuddy\skills\manufacturing-tech-article" 
 | 2026-12-09 | v1.1 | L1 素材方法论：新增 `references/writing-playbook.md`（采集表 12 项 + 采集完成三判据 + 数据翻译四式 + 缺口诊断表 + 素材不足三条退路） |
 | 2026-12-09 | v1.2 | L2 写作自审闭环：模式 B 加"过素材表 → 缺口清单"前置、交稿前两步自审、三行自审记录（改了什么／为什么／没解决） |
 | 2026-12-09 | v1.3 | L3 范文库：新增 `samples/` 两篇脱敏示范稿（客户案例、技术科普，逐段批注＋自身残留问题）＋ `references/sentence-patterns.md` 句式库（开头五式／过渡三式／收尾三式） |
+| 2026-12-09 | v1.3.1 | 仓库化与对外说明：迁至 `G:\Github\manufacturing-tech-article` 并推 GitHub，技能安装路径改为 junction；新增 `README.md`（是什么／怎么用／能带来什么／不适用边界），补 `.gitignore` 与 `.gitattributes`（LF） |
 | 持续 | v1.x | L4 反例滚动：实战改稿脱敏后进 revision-principles 第七节 |
