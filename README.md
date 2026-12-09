@@ -27,7 +27,9 @@
 
 ```bash
 git clone https://github.com/tealun/manufacturing-tech-article.git
-cp -r manufacturing-tech-article ~/.workbuddy/skills/
+mkdir -p ~/.workbuddy/skills/manufacturing-tech-article
+cp -r manufacturing-tech-article/SKILL.md manufacturing-tech-article/references manufacturing-tech-article/samples \
+      ~/.workbuddy/skills/manufacturing-tech-article/
 ```
 
 方式二，目录联接（适合要持续更新，推荐）：
@@ -99,7 +101,7 @@ samples/
 ROADMAP.md                          维护路线、变更记录、仓库与安装位置说明
 ```
 
-`ROADMAP.md`、`.git` 与 `.gitignore` 属于仓库维护文件。单独分发技能时只复制 `SKILL.md`、`references/`、`samples/`。
+`README.md`、`ROADMAP.md` 与 git 元数据（`.git`、`.gitignore`、`.gitattributes`）属于仓库维护文件，不是技能内容。单独分发技能时只复制 `SKILL.md`、`references/`、`samples/`。
 
 ---
 
